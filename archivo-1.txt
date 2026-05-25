@@ -3,4 +3,8 @@ fvhgvjgvjg
 
 dia 2 modificando rama
 
+<<<<<<< Updated upstream
 dia 2 modificando la rama feature 
+=======
+Dia 3 modificando docente 
+>>>>>>> Stashed changes
